@@ -1,0 +1,35 @@
+body {
+  background-color: beige;
+}
+
+h1 {
+  color:whitesmoke; 
+  background-color: sienna;
+  text-align: center;
+  line-height: 200%;
+  width: fit-content;
+  margin: auto;
+  padding: 8px 16px;
+}
+p {
+  color: black;
+
+} 
+
+footer {
+background-color: burlywood;
+text-align: center;
+font-size: small;
+font-style: italic;
+}
+
+nav {
+text-align: center;
+font-weight: bold;
+}
+
+#wrapper {
+  width: 80%;
+  margin-right: auto;
+  margin-left: auto;
+}
